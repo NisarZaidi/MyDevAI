@@ -1,0 +1,6 @@
+{
+  "name": "MyDevAI",
+  "description": "Personal AI engineering assistant with project workspaces, vector memory, syntax-highlighted code blocks, voice input, and modular integration adapters.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

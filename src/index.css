@@ -1,0 +1,121 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #0b0d11;
+    color: #e8ecf2;
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+
+  code,
+  pre,
+  kbd {
+    font-family: var(--font-mono);
+  }
+
+  /* Subtle dark scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.22);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(148, 163, 184, 0.38);
+  }
+}
+
+/* Precision dark syntax highlighting theme (Tokyo/GitHub Dark inspired) */
+.hljs {
+  color: #d8dee9;
+  background: transparent;
+}
+.hljs-comment,
+.hljs-quote {
+  color: #6b7688;
+  font-style: italic;
+}
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-subst {
+  color: #93c5fd;
+  font-weight: 500;
+}
+.hljs-literal,
+.hljs-number,
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag .hljs-attr {
+  color: #fbbf24;
+}
+.hljs-string,
+.hljs-doctag {
+  color: #6ee7b7;
+}
+.hljs-title,
+.hljs-section,
+.hljs-selector-id,
+.hljs-function .hljs-title {
+  color: #60a5fa;
+  font-weight: 500;
+}
+.hljs-type,
+.hljs-class .hljs-title,
+.hljs-built_in {
+  color: #fca5a5;
+}
+.hljs-tag,
+.hljs-name,
+.hljs-attribute {
+  color: #7dd3fc;
+}
+.hljs-regexp,
+.hljs-link {
+  color: #a5f3fc;
+}
+.hljs-symbol,
+.hljs-bullet {
+  color: #f9a8d4;
+}
+.hljs-meta {
+  color: #94a3b8;
+}
+.hljs-addition {
+  color: #6ee7b7;
+  background-color: rgba(16, 185, 129, 0.12);
+}
+.hljs-deletion {
+  color: #fca5a5;
+  background-color: rgba(239, 68, 68, 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
